@@ -1,0 +1,12 @@
+# Sanidhya Anand
+
+> Graduate student in Econometrics and Mathematical Economics at LSE. Research interests: international macroeconomics, trade and energy economics.
+
+## Pages
+- [Home](https://sanidhyaanand.github.io/): MSc Econometrics and Mathematical Economics student at LSE. Research interests in international macroeconomics, trade and energy shocks.
+- [Research](https://sanidhyaanand.github.io/research/): Research proposal on monetary policy coordination during energy shocks, household heterogeneity and non-energy trade.
+- [Projects](https://sanidhyaanand.github.io/projects/): Research code and software projects by Sanidhya Anand.
+- [Contact](https://sanidhyaanand.github.io/contact/): Contact and professional links for Sanidhya Anand.
+
+## Full text
+- [Machine-readable full text](https://sanidhyaanand.github.io/llms-full.txt)
