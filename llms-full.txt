@@ -24,19 +24,10 @@ MTech AI & Data Science
 # Research
 https://sanidhyaanand.github.io/research/
 Research
-Research
 Research proposal · December 2026 · Work in progress
-Monetary policy coordination during energy shocks
-How does trade integration between energy-importing economies alter the output cost of coordinated monetary tightening?
-Motivation
-Energy price shocks reduce real incomes in importing economies. Coordinated monetary tightening can lower world energy prices and restore purchasing power, but contraction also reduces import demand and can transmit recessions across trading partners.
-Proposed framework
-I propose extending Guerrieri, Lorenzoni and Werning (2026) to incorporate the real-income channel and non-energy trade between energy importers. The framework builds on the New Keynesian small open economy model of Galí and Monacelli (2005), introducing idiosyncratic income risks and household financial markets, and an external energy-exporting sector with asymmetric energy endowments.
-Conjecture
-In a heterogeneous-agent setting, the recovery in real incomes associated with coordinated monetary contraction may propagate through non-energy trade, generating an international Keynesian multiplier that partially offsets the contractionary effects of tighter monetary policy.
-Research agenda
-I aim to characterize how this recovery changes the global planner’s inflation-output tradeoff and identify conditions under which trade integration strengthens or weakens the output gap in coordinated equilibria. I also propose studying stylized facts across the Euro Area, East Asia and Scandinavia.
-These are proposed mechanisms and research questions, not established results.
+Real income effects and trade spillovers in coordinated monetary policy during energy shocks.
+Auclert et al. (2024) capture the real income and purchasing power gains associated with lower world energy prices following coordinated monetary contraction, but abstract from trade linkages between energy-importing economies. I propose extending the framework of Guerrieri et al. (2026) to incorporate the real-income channel and non-energy trade between importers.
+Notably, the reduction in world prices in coordinated equilibria can increase real incomes and purchasing power across energy importers (Auclert et al., 2024)—an important aspect for this analysis. I would also follow Guerrieri et al. (2026) to attempt to characterize how the recovery changes the inflation-output tradeoff faced by the global planner.
 References
 Auclert, Monnery, Rognlie and Straub (2024). Managing an energy shock: Fiscal and monetary policy.
 Auclert, Rognlie, Souchier and Straub (2026). Exchange rates and monetary policy with heterogeneous agents: Sizing up the real income channel. NBER WP 28872.
@@ -59,16 +50,17 @@ A project related to predoctoral research opportunities in economics.
 View repository →
 Research code · Private repository
 IMF MFD project
-Project code currently held in a private GitHub repository. Access is restricted until the repository is made public.
-Repository (restricted access) →
+The project code is private.
 
 # Contact
 https://sanidhyaanand.github.io/contact/
 Get in touch
 Contact
-I welcome correspondence on research in international macroeconomics, trade and energy economics.
+I welcome correspondence on research in international macroeconomics and trade.
 Academic affiliation
 London School of Economics and Political Science
 London, United Kingdom
 GitHub
 github.com/sanidhyaanand
+Email
+s.anand13@lse.ac.uk

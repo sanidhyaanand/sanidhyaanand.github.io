@@ -1,18 +1,23 @@
-# Sanidhya Anand — academic website
+# Sanidhya Anand
 
-Static HTML/CSS for GitHub Pages. No dependencies or build step.
+[Academic website](https://sanidhyaanand.github.io/) built with static HTML and CSS.
 
-## Publish
-1. Create a public repository named `sanidhyaanand.github.io` under your GitHub account.
-2. Upload the contents of this folder (not the enclosing folder) to the `main` branch, including `.nojekyll`.
-3. In Settings → Pages, select Deploy from a branch, `main`, `/ (root)`, and Save.
-4. Visit https://sanidhyaanand.github.io after deployment.
+## Preview locally
 
-## Local preview
-Run `python3 -m http.server 8000` from this folder, then visit http://localhost:8000.
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root
+and open [the local site](http://127.0.0.1:8000/). Links and styles use root-relative paths.
 
-## Before publishing
-- Review biography and proposal summary. The original PDF is intentionally excluded because it contains a student ID.
-- Add a verified academic email to `contact/index.html` if desired.
-- Review project descriptions; private IMF code is not copied or exposed. Make that repository public only when authorized, then update the Projects page.
-- After edits, keep `llms.txt`, `llms-full.txt`, and metadata in sync. If using a different domain, update canonical URLs, sitemap, and text files.
+## Editing
+
+Edit `index.html` for the homepage or the corresponding folder’s `index.html`
+for Research, Projects or Contact. All pages share `style.css`.
+
+Keep page descriptions and the text summaries in `llms.txt` and `llms-full.txt`
+in sync with content changes. Update navigation and `sitemap.xml` when adding
+or moving a page.
+
+## Publishing
+
+The GitHub Pages source is intended to be the root of `main` in
+`sanidhyaanand/sanidhyaanand.github.io`. Keep `.nojekyll` in the root.
+No build step is required.
