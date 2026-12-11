@@ -75,7 +75,7 @@ main {
   padding-bottom: 80px;
 }
 
-h1, h2 {
+h1, h2, h3 {
   font-family: Georgia, serif;
   font-weight: 400;
   line-height: 1.18;
@@ -93,7 +93,7 @@ h2 {
   margin: 36px 0 12px;
 }
 
-.entry h2, article h2 {
+.entry h2, .entry h3, article h2 {
   font-size: 24px;
   margin: 8px 0 12px;
 }

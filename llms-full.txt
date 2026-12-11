@@ -40,11 +40,24 @@ Projects
 A selection of computational projects and research code.
 Software project
 Predoc Watch
-A project related to predoctoral research opportunities in economics.
-View repository →
+A bot that monitors predoc.org and mails predoctoral research opportunities in economics. You can use this to filter projects based on your interest and form prioritized rankings in the mail.
+https://github.com/sanidhyaanand/predoc-watch
 Research code · Private repository
 IMF MFD project
 The project code is private.
+Earlier projects in AI/ML and computer science
+Restaurant Chatbot
+Weekend project with a friend to learn more about LangChain and tool prompting
+https://github.com/sanidhyaanand/restaurant_chatbot
+Graph Retrieval Toolkit
+Initial version of a library built for graph machine learning applications for Infolab, CS department at IIT Bombay.
+https://github.com/sanidhyaanand/graphretrievaltoolkit
+Sinkhorn Normalisation for Graph Neural Networks
+Code from my project on sinkhorn normalisation applied to graph neural networks at the University of Vienna
+https://github.com/sanidhyaanand/subgraph
+OpenGL Graphics Engine
+My first-ever project! This was a graphics engine that could render a few 3D scenes using OpenGL.
+https://github.com/sanidhyaanand/glowing-chainsaw
 
 # Contact
 https://sanidhyaanand.github.io/contact/
