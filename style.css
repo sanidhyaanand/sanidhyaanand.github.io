@@ -154,8 +154,13 @@ p {
   font-size: 15px;
 }
 
+article .refs-title {
+  font-size: 1rem;
+  margin-top: 2rem;
+}
+
 .refs {
-  font-size: 15px;
+  font-size: 0.875rem;
   padding-left: 20px;
 }
 

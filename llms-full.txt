@@ -30,14 +30,8 @@ Monetary contraction, whether coordinated or not, also lowers demand for imports
 Auclert et al. (2024) capture the real income and purchasing power gains associated with lower world energy prices following coordinated monetary contraction, but abstract from trade linkages between energy-importing economies. I propose extending the framework of Guerrieri et al. (2026) to incorporate the real-income channel and non-energy trade between importers.
 References
 Auclert, Monnery, Rognlie and Straub (2024). Managing an energy shock: Fiscal and monetary policy.
-Auclert, Rognlie, Souchier and Straub (2026). Exchange rates and monetary policy with heterogeneous agents: Sizing up the real income channel. NBER WP 28872.
-Bates, Bodnár, Botelho and Rousseau (2025). Real wage catch-up in the euro area. ECB Economic Bulletin (5).
-Bodenstein, Erceg and Guerrieri (2011). Oil shocks and external adjustment. Journal of International Economics 83(2).
 Caselli and Dizioli (2025). Missing imports in the euro area: Domestic monetary policy, cross-border synchronization, and demand composition. IMF WP 2025/140.
-de Ferra, Mitman and Romei (2020). Household heterogeneity and the transmission of foreign shocks. Journal of International Economics 124.
-Galí and Monacelli (2005). Monetary policy and exchange rate volatility in a small open economy. Review of Economic Studies 72(3).
 Guerrieri, Lorenzoni and Werning (2026). Global price shocks and international monetary coordination. NBER WP 33840.
-Shen, Gu, Abeysinghe and Shi (2025). Revisiting the impact of oil price shocks on macroeconomic performance: An international perspective. Economic Modelling 144.
 
 # Projects
 https://sanidhyaanand.github.io/projects/
