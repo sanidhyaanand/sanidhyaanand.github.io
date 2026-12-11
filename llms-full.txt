@@ -4,7 +4,7 @@ London School of Economics
 Sanidhya Anand
 MSc Econometrics and Mathematical Economics
 About
-I am a graduate student at the London School of Economics, interested in international macroeconomics, international trade and the economics of energy. I intend to pursue a PhD in Economics.
+I am a graduate student at the London School of Economics, interested in macroeconomic theory, international macroeconomics and international trade. I intend to pursue a PhD in Economics.
 Before joining LSE, I worked as a management consultant in the energy and technology investment sector at Nomura Research Institute. I studied Energy Science and Engineering and AI & Data Science at IIT Bombay, where I also pursued a minor in Computer Science.
 My current research examines international monetary policy coordination in response to energy price shocks, with a focus on household heterogeneity and trade spillovers.
 Current research →
@@ -26,8 +26,9 @@ https://sanidhyaanand.github.io/research/
 Research
 Research proposal · December 2026 · Work in progress
 Real income effects and trade spillovers in coordinated monetary policy during energy shocks.
+A global energy supply shock directly affects energy-importing economies through an increase in the price of energy. In the literature, when households have realistically high MPCs and low substitutability between energy and domestic goods, energy price shocks can depress real incomes (Auclert et al., 2024). As a result, households face an income effect and respond by reducing their overall consumption, which leads to a reduction in demand for both domestic and imported goods.
+Monetary contraction, whether coordinated or not, also lowers demand for imports (termed ”trade spillovers”) by reducing domestic expenditure (Caselli and Dizioli, 2025). Trade spillovers can therefore alter the output cost associated with coordinated monetary tightening.
 Auclert et al. (2024) capture the real income and purchasing power gains associated with lower world energy prices following coordinated monetary contraction, but abstract from trade linkages between energy-importing economies. I propose extending the framework of Guerrieri et al. (2026) to incorporate the real-income channel and non-energy trade between importers.
-Notably, the reduction in world prices in coordinated equilibria can increase real incomes and purchasing power across energy importers (Auclert et al., 2024)—an important aspect for this analysis. I would also follow Guerrieri et al. (2026) to attempt to characterize how the recovery changes the inflation-output tradeoff faced by the global planner.
 References
 Auclert, Monnery, Rognlie and Straub (2024). Managing an energy shock: Fiscal and monetary policy.
 Auclert, Rognlie, Souchier and Straub (2026). Exchange rates and monetary policy with heterogeneous agents: Sizing up the real income channel. NBER WP 28872.
@@ -56,7 +57,7 @@ The project code is private.
 https://sanidhyaanand.github.io/contact/
 Get in touch
 Contact
-I welcome correspondence on research in international macroeconomics and trade.
+I welcome correspondence in macroeconomic theory, international macroeconomics and trade.
 Academic affiliation
 London School of Economics and Political Science
 London, United Kingdom
